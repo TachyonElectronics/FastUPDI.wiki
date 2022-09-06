@@ -1,6 +1,6 @@
 **NOTE: All arguments (except file names) are CASE SENSITIVE**
 ## Global options
-- `-? [-Operation]` Display global or operation-sepcific help message
+- `-? [-Operation]` Display global or operation-specific help message
 - `-p <port>` Specify port (*Required*)
 - `-d <device>` Select device (*Required*)
 - `-c <filename>` Specify config file
