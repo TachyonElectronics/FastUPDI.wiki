@@ -1,1 +1,1 @@
-Welcome to the FastUPDI wiki!
+# [Usage](https://github.com/TachyonElectronics/FastUPDI/wiki/Usage)
